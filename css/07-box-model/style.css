@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.box {
+    background-color: brown;
+    color: white;
+    height: 300px;
+    width: 300px;
+    /* margin: 10px; */
+    /* border: 2px solid white; */
+    /* border-width: 2px;
+    border-style: dashed;
+    border-color: aquamarine; */
+    border: 40px solid paleturquoise;
+    padding: 80px;
+
+
+    /* margin-top: 40px;
+    margin-left: 50px;
+    margin-bottom: 70px;
+    margin-right: 10px; */
+
+    /* margin from all 4 sides (margin top,margin left,margin bottom,margin rigt) */
+}
+
+.box1 {
+    height: 300px;
+    width: 300px;
+    background-color: orange;
+    border: 10px solid blueviolet;
+    padding: 40px;
+}
