@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    height: 100vh;
+    /* background-color: purple; */
+    background: linear-gradient(to right, rgb(55, 65, 81), rgb(17, 24, 39), rgb(0, 0, 0));
+    /* background: linear-gradient(to bottom right, red, blue, black, brown, purple); */
+    padding: 0.1px;
+}
+
+.card {
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    /* background: linear-gradient(to right, rgb(17, 24, 39), rgb(75, 85, 99)); */
+
+    margin-top: 10%;
+    margin-left: 40%;
+    border-radius: 20px;
+    box-shadow: 0 0 5px white;
+    overflow: hidden;
+}
+
+.card .top {
+    height: 40%;
+    border-bottom: 2px solid white;
+    /* background-color: orange; */
+    position: relative;
+
+    background: url('https://i.pinimg.com/1200x/fa/35/1c/fa351c543f8125bbfeea69bf529d81f1.jpg');
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.top .profilePic {
+    height: 150px;
+    width: 150px;
+    border: 2px solid white;
+
+    position: absolute;
+    bottom: -50px;
+    border-radius: 50%;
+    left: 26%;
+    overflow: hidden;
+
+}
+
+.profilePic img {
+    height: 100%;
+    width: 100%;
+    background-position: top;
+    background-size: cover;
+
+}
+
+.card .bottom {
+    height: 60%;
+    /* background-color: aquamarine; */
+    padding: 50px 10px;
+
+
+}
+
+.bottom h2 {
+    color: #1E293B;
+    text-align: center;
+}
+
+.bottom h3 {
+    color: #2563EB;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.bottom .about {
+    color: #64748B;
+    text-align: center;
+    font-size: 16px;
+}
