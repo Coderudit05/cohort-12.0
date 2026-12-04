@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display Flex</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: black;
+        color: white;
+      }
+
+      .section {
+        height: 100vh;
+        width: 100vw;
+
+        display: flex; /* by default flex-direction is row but you can change using flex-directin:column*/
+        /* flex-direction: column; */
+
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+      }
+
+      /* Flex & Grid -> They both properties are used to align the elements in x & y dimentions */
+      /* Flex -> You can make alignment in only one direction at a time (x or y) */
+      /* Grid -> You can make alignment in both the directions at the same time (x & y) */
+
+      /* Note : Always you give display properties to the specefic element except flex & grid */
+      /* Note : When you want to apply flex or grid property to the elements so you will give this to their respective nearest parent element */
+      .box {
+        height: 100px;
+        width: 100px;
+        border: white;
+
+        display: flex;
+      }
+
+      .box1 {
+        background-color: purple;
+      }
+
+      .box2 {
+        background-color: orange;
+      }
+
+      .box3 {
+        background-color: yellowgreen;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="section">
+      <div class="box box1"></div>
+      <div class="box box2"></div>
+      <div class="box box3"></div>
+    </div>
+  </body>
+</html>
