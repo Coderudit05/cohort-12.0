@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visibility Hidden</title>
+    <style>
+      body {
+        background-color: black;
+        color: white;
+      }
+
+      .block {
+        /* Note : Block Elements can change their height & width according to the given dimentions */
+        background-color: purple;
+        height: 100px;
+        width: 100px;
+
+        display: inline;
+      }
+      .inline {
+        /* Note : Inline Elements can never change their heigth & width they always take the same width
+           How to change -> ?
+           
+           You can make them eigher as block elements or else inline-block*/
+        background-color: brown;
+        height: 100px;
+        width: 100px;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="block">I am block</div>
+    <span class="inline">I am Inline</span>
+  </body>
+</html>

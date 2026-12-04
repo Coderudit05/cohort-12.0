@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visibility Hidden</title>
+    <style>
+      body {
+        background-color: black;
+        color: white;
+      }
+
+      /* Note : Inline-Block -> They will remove the default nature of block & inline elements 
+                and then they will have to adjust their height & width and position accordign to the code */
+
+      .block {
+        background-color: purple;
+        display: inline-block;
+        height: 100px;
+        width: 100px;
+      }
+      .inline {
+        background-color: brown;
+        display: inline-block;
+        height: 100px;
+        width: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="block">I am block</div>
+    <span class="inline">I am Inline</span>
+  </body>
+</html>
