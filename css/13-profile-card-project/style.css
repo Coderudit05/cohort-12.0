@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.parent {
+    height: 100vh;
+    background-color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    /* height: 400px; */
+    /* width: 350px; */
+    background: linear-gradient(180deg,
+            #E8F0F4 0%,
+            #D9F0F0 45%,
+            #B8E9EA 100%);
+
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.profileWrapper {
+    /* background-color: purple; */
+    padding: 20px;
+
+}
+
+
+.profile {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+
+}
+
+.profile img {
+    height: 100%;
+    width: 100%;
+    background-position: center;
+
+}
+
+.profileWrapper h2 {
+    color: gray;
+}
+
+.profileWrapper h3 {
+    color: #CBB9A3;
+}
+
+.skills {
+    /* background-color: purple; */
+    display: flex;
+    gap: 10px;
+
+    padding: 0px 10px;
+
+}
+
+.skills span {
+    background-color: #E0EBED;
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
