@@ -30,6 +30,8 @@
     /* background-color: purple; */
     padding: 20px;
 
+    position: relative;
+
 }
 
 
@@ -56,6 +58,28 @@
     color: #CBB9A3;
 }
 
+
+.saveIcon {
+    background-color: white;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.saveIcon i {
+    font-size: 30px;
+    color: greenyellow;
+}
+
+
+
 .skills {
     /* background-color: purple; */
     display: flex;
@@ -70,4 +94,38 @@
     border: 1px solid white;
     padding: 10px 20px;
     border-radius: 20px;
+}
+
+.status {
+    /* background-color: purple; */
+    margin-top: 20px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    border-top: 2px solid gray;
+}
+
+.status .feature {
+    /* background-color: purple; */
+
+    display: flex;
+    flex-direction: column;
+}
+
+.cardButton {
+    /* background-color: purple; */
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+}
+
+.cardButton button {
+    padding: 10px 50px;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+    background-color: #173E35;
+    color: white;
 }
