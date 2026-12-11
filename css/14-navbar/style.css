@@ -11,6 +11,7 @@ header {
 
 nav {
     /* background-color: purple; */
+    /* background-color: black; */
     max-width: 1400px;
     display: flex;
     height: 64px;
@@ -43,6 +44,12 @@ nav ul {
 ul a {
     text-decoration: none;
     color: black;
+    transition-property: all;
+    transition-duration: 0.5s;
+}
+
+ul a:hover {
+    color: red;
 }
 
 
@@ -52,6 +59,14 @@ nav #navBtn {
     border: none;
     cursor: pointer;
     font-size: 18px;
-    background-color: brown;
+    /* background-color: brown; */
+    border: 1px solid gray;
+    transition-property: all;
+    transition-duration: 0.5s;
+}
+
+
+#navBtn:hover {
+    background-color: purple;
     color: white;
 }
