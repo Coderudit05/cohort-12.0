@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    /* background-color: black; */
+    color: white;
+    box-shadow: 0px 0px 10px black;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 40px;
+    /* background-color: purple; */
+    max-width: 1400px;
+    margin: 0px auto;
+    height: 64px;
+}
+
+#logo {
+    font-size: 30px;
+    color: brown;
+    font-weight: 900;
+
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+
+nav button {
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    font-size: 20px;
+}
+
+/* this is the hero section */
+
+#hero {
+    height: calc(100vh - 64px);
+    /* background-color: purple; */
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+#heroStatus {
+    background-color: #E5DFF9;
+    font-size: 24px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: #6A66FD;
+}
+
+#heading {
+    font-size: 70px;
+    text-align: center;
+    line-height: 70px;
+}
+
+#heading span {
+    color: #635EF6;
+}
+
+#heroPara {
+    /* background-color: purple; */
+    max-width: 750px;
+    text-align: center;
+    color: #777B89;
+}
+
+#heroButtons {
+    /* background-color: purple; */
+    display: flex;
+    gap: 20px;
+
+}
+
+#heroButtons button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+
+#heroButtons button:nth-child(1) {
+    background-color: #6560F8;
+    color: white;
+}
+
+#heroButtons button:nth-child(2) {
+    /* background-color: purple; */
+    border: 1px solid #000;
+}
