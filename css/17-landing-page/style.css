@@ -84,7 +84,7 @@ nav button {
 
 #services {
     min-height: 100vh;
-    background-color: gray;
+    /* background-color: gray; */
     padding: 20px;
 }
 
@@ -110,9 +110,118 @@ nav button {
 }
 
 #cardsWrapper .card {
-    height: 300px;
-    width: 300px;
-    background-color: blueviolet;
+    /* height: 300px; */
+    min-height: 300px;
+
+    box-shadow: 0px 0px 10px gray;
+    max-width: 350px;
+    /* background-color: blueviolet; */
     border: 1px solid black;
     border-radius: 20px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.card i {
+    background-color: pink;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card p {
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.card .feature {
+    margin-bottom: 10px;
+    display: flex;
+    gap: 4px;
+}
+
+.card .feature span {
+    /* background-color: purple; */
+    border: 1px solid gray;
+    border-radius: 20px;
+    padding: 4px 8px;
+
+}
+
+.card a {
+    /* background-color: purple; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: whitesmoke;
+    padding: 8px 20px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    color: black;
+    font-weight: 300;
+}
+
+
+/* This is team section */
+
+#team {
+    min-height: 100vh;
+
+    padding: 40px;
+
+}
+
+#team #status {
+    /* align-self: center; */
+    margin-top: 50px;
+    margin: 0px auto;
+    width: fit-content;
+    font-size: 40px;
+
+    /* background-color: purple; */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: rgba(255, 228, 196, 0.615);
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+#team #status span {
+    height: 10px;
+    width: 10px;
+    background-color: #C5584C;
+    border-radius: 50%;
+}
+
+
+#team h3 {
+    text-align: center;
+    width: fit-content;
+    margin: 10px auto;
+    font-size: 80px;
+}
+
+#team h3 span {
+    color: #C5584C;
+}
+
+#team p {
+    /* background-color: brown; */
+    max-width: 600px;
+    margin: 10px auto;
+    text-align: center;
+    color: gray;
+    font-size: 18px;
 }
