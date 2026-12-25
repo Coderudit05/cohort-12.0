@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+    gap: 30px;
+}
+
+.box {
+    height: 300px;
+    width: 300px;
+    box-shadow: 0px 0px 10px black;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.box:hover {
+    background-color: whitesmoke;
+}
+
+
+#btn1 {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+#btn1:hover {
+    background-color: plum;
+}
+
+input {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: 2px solid rgb(10, 120, 83);
+    /* outline: 2px solid purple; */
+}
+
+input:focus {
+    background-color: rgba(153, 205, 50, 0.38);
+    outline: none;
+}
+
+#btn2 {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+#btn2:hover {
+    background-color: green;
+}
+
+#btn2:active {
+    background-color: purple;
+}
+
+
+a:visited {
+    color: blueviolet;
+}
