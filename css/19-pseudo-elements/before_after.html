@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Before & After</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      button {
+        padding: 10px 20px;
+        font-size: 18px;
+        border-radius: 10px;
+        border: none;
+        background-color: purple;
+        color: white;
+      }
+
+      button::before {
+        content: "🩷🩷";
+      }
+
+      button::after {
+        content: "🩷🩷";
+      }
+    </style>
+  </head>
+  <body>
+    <button>Get 🩷🩷 Started</button>
+  </body>
+</html>
