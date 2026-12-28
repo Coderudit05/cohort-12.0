@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transition Basics</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        background-color: black;
+        height: 100%;
+      }
+
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .box {
+        height: 200px;
+        width: 200px;
+        background-color: aquamarine;
+        border-radius: 10px;
+        cursor: pointer;
+        transition-property: all;
+        transition-duration: 0.5s;
+
+      }
+
+      /* Transition : It means changing in the state with respect to the time */
+      .box:hover {
+        background-color: brown;
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>
